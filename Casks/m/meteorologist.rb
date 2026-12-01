@@ -1,6 +1,6 @@
 cask "meteorologist" do
   version "5.1.3"
-  sha256 "c2ed4909f164a66afa3784be7cff9d17e0b5b60a8ad415e466ee99ef48868803"
+  sha256 "4098c1f0f59b32168dcccb1c57752b150e0b3eec759e94aa454b73b7f59f3dbe"
 
   url "https://downloads.sourceforge.net/heat-meteo/Meteorologist-#{version}.dmg"
   name "Meteorologist"
